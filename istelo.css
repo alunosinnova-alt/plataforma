@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #5dade2, #3498db);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#gameContainer {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    padding: 30px;
+    max-width: 900px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #1976d2;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+#gameInfo {
+    display: flex;
+    justify-content: space-between;
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+#canvas {
+    border: 4px solid #1976d2;
+    border-radius: 5px;
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    background: #87ceeb;
+}
+
+#slowWarning {
+    display: none;
+    background: #bbdefb;
+    border: 2px solid #2196f3;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+    color: #1565c0;
+    font-weight: bold;
+}
+
+#controls {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #666;
+}
+
+.highlight {
+    color: #2196f3;
+    font-weight: bold;
+}
+
+#quizContainer {
+    display: none;
+    background: #fffde7;
+    border: 4px solid #fbc02d;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+#quizContainer h2 {
+    color: #f57f17;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#question {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.option {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid #64b5f6;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.option:hover {
+    background: #e3f2fd;
+}
+
+.option.selected {
+    background: #2196f3;
+    color: white;
+    border-color: #1976d2;
+}
+
+#submitAnswer {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#submitAnswer:hover {
+    background: #45a049;
+}
+
+#submitAnswer:disabled {
+    background: #9e9e9e;
+    cursor: not-allowed;
+}
+
+#feedback {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#feedback.correct {
+    background: #c8e6c9;
+    color: #2e7d32;
+}
+
+#feedback.incorrect {
+    background: #ffcdd2;
+    color: #c62828;
+}
+
+#levelComplete, #gameOver, #victory {
+    display: none;
+    text-align: center;
+    padding: 40px;
+}
+
+#levelComplete h2 {
+    color: #4caf50;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+#gameOver h2 {
+    color: #f44336;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+#victory h2 {
+    color: #4caf50;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.button {
+    padding: 15px 30px;
+    background: #2196f3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.button:hover {
+    background: #1976d2;
+}

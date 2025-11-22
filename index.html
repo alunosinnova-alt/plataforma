@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma Financeira - 8 Níveis</title>
+  <link rel="stylesheet" href="istelo.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <h1>Plataforma Financeira - 8 Níveis</h1>
+        
+        <div id="gameInfo">
+            <div>🏆 Pontos: <span id="score">0</span></div>
+            <div>Nível <span id="currentLevel">1</span>/8</div>
+            <div>❤️ Vidas: <span id="lives">3</span></div>
+        </div>
+        
+        <canvas id="canvas" width="800" height="400"></canvas>
+        
+        <div id="slowWarning">⚠️ MOVIMENTO LENTO! ⚠️</div>
+        
+        <div id="controls">
+            Use as setas ← → ou A D para mover | ESPAÇO para pular<br>
+            <span class="highlight">Pressione Z para pular de fase (teste)</span>
+        </div>
+        
+        <div id="quizContainer">
+            <h2>Quiz de Finanças 💰</h2>
+            <div id="question"></div>
+            <div id="options"></div>
+            <button id="submitAnswer" disabled>Confirmar Resposta</button>
+            <div id="feedback"></div>
+        </div>
+        
+        <div id="levelComplete">
+            <h2>Nível Completo! 🎉</h2>
+            <p style="font-size: 20px; margin-bottom: 20px;">Prepare-se para o próximo desafio!</p>
+            <button class="button" onclick="nextLevel()">Próximo Nível →</button>
+        </div>
+        
+        <div id="gameOver">
+            <h2>Game Over!</h2>
+            <p style="font-size: 20px; margin: 20px 0;">Você chegou ao Nível <span id="finalLevel"></span></p>
+            <p style="font-size: 20px;">Pontuação final: <span id="finalScore"></span></p>
+            <button class="button" onclick="resetGame()">Jogar Novamente</button>
+        </div>
+        
+        <div id="victory">
+            <h2>Vitória Total! 🏆🎉</h2>
+            <p style="font-size: 20px; margin: 20px 0;">Você completou todos os 8 níveis!</p>
+            <p style="font-size: 24px; color: #fbc02d; font-weight: bold; margin: 20px 0;">Pontuação: <span id="victoryScore"></span>/8</p>
+            <p style="font-size: 18px; margin-bottom: 20px;">Parabéns! Você é um mestre das finanças! 💰</p>
+            <button class="button" onclick="resetGame()">Jogar Novamente</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
